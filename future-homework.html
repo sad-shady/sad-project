@@ -229,6 +229,7 @@
     <nav class="sidebar">
         <div class="side-icon" onclick="changeContent('homePage')"><img src="https://raw.githubusercontent.com/helloflygh/Titanv3/main/T!tan-sidebar-logo.png"></div>
         <div class="side-icon" onclick="changeContent('gamesPage')"><img src="https://raw.githubusercontent.com/helloflygh/games/main/pngimg.com%20-%20gamepad_PNG58.png"></div>
+        <div class="side-icon" onclick="changeContent('aiPage')"><img src="https://raw.githubusercontent.com/sad-shady/sad-project/refs/heads/main/robotic-icon.png"></div>
         <div class="side-icon" onclick="changeContent('soundboardPage')"><img src="https://raw.githubusercontent.com/helloflygh/games/main/soundboard-icon.png"></div>
         <div class="side-icon" onclick="changeContent('appsPage')"><img src="https://raw.githubusercontent.com/helloflygh/Titanv3/main/apps.png"></div>
         <div class="side-icon" onclick="changeContent('moviesPage')"><img src="https://raw.githubusercontent.com/sad-shady/sad-project/main/film-movie-icon.webp"></div>
@@ -275,9 +276,9 @@
             
             <h2 class="section-title" id="featuredHeader">Featured Games</h2>
             <div class="grid" id="featuredGrid">
+<div class="item" data-title="Car King Arena" onclick="launchGame('https://raw.githubusercontent.com/CoolDude2349/Offline-HTML-Games-Pack/master/offline/car-king-arena.html')"><img src="https://raw.githubusercontent.com/xxuep/offline-game-thumbnails/main/carkingarenaa.jpg"><div class="title">Car King Arena</div></div>
+<div class="item" data-title="Hover Racer Drive" onclick="launchGame('https://raw.githubusercontent.com/CoolDude2349/Offline-Single-File-Games/master/offline/hover-racer-drive.html')"><img src="https://raw.githubusercontent.com/xxuep/offline-game-thumbnails/main/hoverracerdrivee.jpe"><div class="title">Hover Racer Drive</div></div>
                 <div class="item" data-title="Omega Pearl" onclick="launchGame('https://raw.githubusercontent.com/sad-shady/homeworkhelp/refs/heads/main/Omega-assignment.html')"><img src="https://raw.githubusercontent.com/sad-shady/homeworkhelp/main/Screenshot%202026-10-06%20082438.png"><div class="title">Omega Pearl</div></div>
-                <div class="item" data-title="1v1 LOL" onclick="launchGame('https://raw.githubusercontent.com/CoolDude2349/Offline-Single-File-Games/master/offline/1v1.lol.html')"><img src="https://raw.githubusercontent.com/helloflygh/games/main/1v1lol.jpeg"><div class="title">1v1 LOL</div></div>
-                <div class="item" data-title="3Dash" onclick="launchGame('https://raw.githubusercontent.com/helloflygh/games/main/3dash.html')"><img src="https://raw.githubusercontent.com/helloflygh/games/main/3dash.jpeg"><div class="title">3Dash</div></div>
                 <div class="item" data-title="Ages of Conflict" onclick="launchGame('https://raw.githubusercontent.com/wasmdotrip/wasm.rip/refs/heads/main/files/aoc/index.html')"><img src="https://raw.githubusercontent.com/helloflygh/games/main/download%20(46).jpeg"><div class="title">Ages of Conflict</div></div>
                 <div class="item" data-title="Apple Worm" onclick="launchGame('https://raw.githubusercontent.com/helloflygh/Titanv3/main/applewormgame.html')"><img src="https://raw.githubusercontent.com/helloflygh/games/main/appleworm.jpeg"><div class="title">Apple Worm</div></div>
             </div>
@@ -671,7 +672,13 @@
             <button class="show-more-btn" id="allGamesShowMoreBtn" onclick="toggleAllGames()">Show More</button>
         </div>
 
-        
+        <div id="appsPage" class="page-content">
+            <h1>Ai</h1>
+            <input type="text" placeholder="Search ai models..." class="search-bar" id="appSearch" onkeyup="filterItems('appsPage', 'appSearch')">
+            <div class="grid" id="appGrid">
+                <div class="item" data-title="Gauth AI" onclick="launchGame('https://raw.githubusercontent.com/sad-shady/sad-project/refs/heads/main/iframe%20test%2012-3')"><img src="https://raw.githubusercontent.com/sad-shady/sad-project/main/images%20(2).png"><div class="title">Gn-Math</div></div>
+            </div>
+        </div>
         
         <div id="appsPage" class="page-content">
             <h1>Apps</h1>
